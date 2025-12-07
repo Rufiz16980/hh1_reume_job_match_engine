@@ -1,0 +1,70 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# --- IDEs and editors ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS-generated files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs and caches ---
+*.log
+logs/
+*.rdb
+
+# --- Temporary and local data ---
+temp/
+spark-temp/
+archive/
+data_pipeline/data/Resumes_pdf/
+data_pipeline/data/Resumes_pdf/Resumes PDF/
+!data_pipeline/data/README.md
+
+# --- Streamlit cache ---
+.streamlit/
+.cache/
+
+# --- Model weights / checkpoints ---
+*.pt
+*.bin
+*.ckpt
+
+# --- Alembic and migrations ---
+alembic.ini
+alembic/versions/
+migrations/
+
+# --- Local results ---
+saved_jobs.json
+results_ranked.json
+results_search.json
+
+# --- Jupyter / notebook ---
+*.ipynb_checkpoints/
+
+# --- Redis snapshots ---
+dump.rdb
+
+# --- Uploads and parsed data ---
+uploads/
+parsed_json/
+match_results/
+
+# --- Spark intermediate data ---
+spark-temp/
+
+# --- Archive or temp outputs ---
+archive/
+temp/

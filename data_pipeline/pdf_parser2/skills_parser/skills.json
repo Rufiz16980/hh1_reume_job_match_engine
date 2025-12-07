@@ -1,0 +1,4994 @@
+[
+    {
+        "skill": ".net",
+        "synonyms": []
+    },
+    {
+        "skill": "access",
+        "synonyms": []
+    },
+    {
+        "skill": "access database",
+        "synonyms": []
+    },
+    {
+        "skill": "account management",
+        "synonyms": []
+    },
+    {
+        "skill": "accounting",
+        "synonyms": []
+    },
+    {
+        "skill": "accounts payable",
+        "synonyms": []
+    },
+    {
+        "skill": "accounts receivable",
+        "synonyms": []
+    },
+    {
+        "skill": "acquisition",
+        "synonyms": []
+    },
+    {
+        "skill": "acquisitions",
+        "synonyms": []
+    },
+    {
+        "skill": "active directory",
+        "synonyms": []
+    },
+    {
+        "skill": "ad words",
+        "synonyms": []
+    },
+    {
+        "skill": "administration",
+        "synonyms": []
+    },
+    {
+        "skill": "administrative support",
+        "synonyms": []
+    },
+    {
+        "skill": "admissions",
+        "synonyms": []
+    },
+    {
+        "skill": "adobe",
+        "synonyms": []
+    },
+    {
+        "skill": "adobe creative suite",
+        "synonyms": []
+    },
+    {
+        "skill": "advertising",
+        "synonyms": []
+    },
+    {
+        "skill": "affiliate",
+        "synonyms": []
+    },
+    {
+        "skill": "agile",
+        "synonyms": []
+    },
+    {
+        "skill": "ai",
+        "synonyms": []
+    },
+    {
+        "skill": "ajenti",
+        "synonyms": []
+    },
+    {
+        "skill": "algorithms",
+        "synonyms": []
+    },
+    {
+        "skill": "alipay",
+        "synonyms": []
+    },
+    {
+        "skill": "alliances",
+        "synonyms": []
+    },
+    {
+        "skill": "altair",
+        "synonyms": []
+    },
+    {
+        "skill": "anaconda",
+        "synonyms": []
+    },
+    {
+        "skill": "analysis",
+        "synonyms": []
+    },
+    {
+        "skill": "analytical",
+        "synonyms": []
+    },
+    {
+        "skill": "analytical skills",
+        "synonyms": []
+    },
+    {
+        "skill": "analytics",
+        "synonyms": []
+    },
+    {
+        "skill": "analyze",
+        "synonyms": []
+    },
+    {
+        "skill": "analyze data",
+        "synonyms": []
+    },
+    {
+        "skill": "analyzing data",
+        "synonyms": []
+    },
+    {
+        "skill": "android",
+        "synonyms": []
+    },
+    {
+        "skill": "annoy",
+        "synonyms": []
+    },
+    {
+        "skill": "annual budget",
+        "synonyms": []
+    },
+    {
+        "skill": "ansible",
+        "synonyms": []
+    },
+    {
+        "skill": "apache-libcloud",
+        "synonyms": []
+    },
+    {
+        "skill": "apex",
+        "synonyms": []
+    },
+    {
+        "skill": "api",
+        "synonyms": []
+    },
+    {
+        "skill": "apis",
+        "synonyms": []
+    },
+    {
+        "skill": "apistar",
+        "synonyms": []
+    },
+    {
+        "skill": "application support",
+        "synonyms": []
+    },
+    {
+        "skill": "apscheduler",
+        "synonyms": []
+    },
+    {
+        "skill": "apsw",
+        "synonyms": []
+    },
+    {
+        "skill": "architecture",
+        "synonyms": []
+    },
+    {
+        "skill": "architectures",
+        "synonyms": []
+    },
+    {
+        "skill": "arrow",
+        "synonyms": []
+    },
+    {
+        "skill": "as-is analysis",
+        "synonyms": []
+    },
+    {
+        "skill": "asciimatics",
+        "synonyms": []
+    },
+    {
+        "skill": "asp",
+        "synonyms": []
+    },
+    {
+        "skill": "assembly",
+        "synonyms": []
+    },
+    {
+        "skill": "asset management",
+        "synonyms": []
+    },
+    {
+        "skill": "astropy",
+        "synonyms": []
+    },
+    {
+        "skill": "asyncio",
+        "synonyms": []
+    },
+    {
+        "skill": "audio",
+        "synonyms": []
+    },
+    {
+        "skill": "audiolazy",
+        "synonyms": []
+    },
+    {
+        "skill": "audioread",
+        "synonyms": []
+    },
+    {
+        "skill": "audit",
+        "synonyms": []
+    },
+    {
+        "skill": "auditing",
+        "synonyms": []
+    },
+    {
+        "skill": "authomatic",
+        "synonyms": []
+    },
+    {
+        "skill": "auto cad",
+        "synonyms": []
+    },
+    {
+        "skill": "autobahnpython",
+        "synonyms": []
+    },
+    {
+        "skill": "autocad",
+        "synonyms": []
+    },
+    {
+        "skill": "automated billing",
+        "synonyms": []
+    },
+    {
+        "skill": "automation",
+        "synonyms": []
+    },
+    {
+        "skill": "aviation",
+        "synonyms": []
+    },
+    {
+        "skill": "awesome-django",
+        "synonyms": []
+    },
+    {
+        "skill": "awesome-flask",
+        "synonyms": []
+    },
+    {
+        "skill": "awesome-pyramid",
+        "synonyms": []
+    },
+    {
+        "skill": "awesome-slugify",
+        "synonyms": []
+    },
+    {
+        "skill": "awesome-sphinxdoc",
+        "synonyms": []
+    },
+    {
+        "skill": "awesome-sqlalchemy",
+        "synonyms": []
+    },
+    {
+        "skill": "aws",
+        "synonyms": []
+    },
+    {
+        "skill": "aws-cli",
+        "synonyms": []
+    },
+    {
+        "skill": "babel",
+        "synonyms": []
+    },
+    {
+        "skill": "bandersnatch",
+        "synonyms": []
+    },
+    {
+        "skill": "bank reconciliation",
+        "synonyms": []
+    },
+    {
+        "skill": "banking",
+        "synonyms": []
+    },
+    {
+        "skill": "bashplotlib",
+        "synonyms": []
+    },
+    {
+        "skill": "bcbio-nextgen",
+        "synonyms": []
+    },
+    {
+        "skill": "bccb",
+        "synonyms": []
+    },
+    {
+        "skill": "beaker",
+        "synonyms": []
+    },
+    {
+        "skill": "beautifulsoup",
+        "synonyms": []
+    },
+    {
+        "skill": "beets",
+        "synonyms": []
+    },
+    {
+        "skill": "benchmark",
+        "synonyms": []
+    },
+    {
+        "skill": "benchmarking",
+        "synonyms": []
+    },
+    {
+        "skill": "beverage",
+        "synonyms": []
+    },
+    {
+        "skill": "big data",
+        "synonyms": []
+    },
+    {
+        "skill": "billing",
+        "synonyms": []
+    },
+    {
+        "skill": "biology",
+        "synonyms": []
+    },
+    {
+        "skill": "biopython",
+        "synonyms": []
+    },
+    {
+        "skill": "bitbake",
+        "synonyms": []
+    },
+    {
+        "skill": "bjoern",
+        "synonyms": []
+    },
+    {
+        "skill": "blaze",
+        "synonyms": []
+    },
+    {
+        "skill": "bleach",
+        "synonyms": []
+    },
+    {
+        "skill": "bokeh",
+        "synonyms": []
+    },
+    {
+        "skill": "boto3",
+        "synonyms": []
+    },
+    {
+        "skill": "bottle",
+        "synonyms": []
+    },
+    {
+        "skill": "bpython",
+        "synonyms": []
+    },
+    {
+        "skill": "brand",
+        "synonyms": []
+    },
+    {
+        "skill": "branding",
+        "synonyms": []
+    },
+    {
+        "skill": "broadcast",
+        "synonyms": []
+    },
+    {
+        "skill": "budget",
+        "synonyms": []
+    },
+    {
+        "skill": "budget management",
+        "synonyms": []
+    },
+    {
+        "skill": "budgeting",
+        "synonyms": []
+    },
+    {
+        "skill": "build relationships",
+        "synonyms": []
+    },
+    {
+        "skill": "buildout",
+        "synonyms": []
+    },
+    {
+        "skill": "business analysis",
+        "synonyms": []
+    },
+    {
+        "skill": "business cases",
+        "synonyms": []
+    },
+    {
+        "skill": "business continuity",
+        "synonyms": []
+    },
+    {
+        "skill": "business development",
+        "synonyms": []
+    },
+    {
+        "skill": "business intelligence",
+        "synonyms": []
+    },
+    {
+        "skill": "business issues",
+        "synonyms": []
+    },
+    {
+        "skill": "business management",
+        "synonyms": []
+    },
+    {
+        "skill": "business object",
+        "synonyms": []
+    },
+    {
+        "skill": "business planning",
+        "synonyms": []
+    },
+    {
+        "skill": "business plans",
+        "synonyms": []
+    },
+    {
+        "skill": "business process",
+        "synonyms": []
+    },
+    {
+        "skill": "business process re-engineering",
+        "synonyms": []
+    },
+    {
+        "skill": "business stakeholders",
+        "synonyms": []
+    },
+    {
+        "skill": "business strategy",
+        "synonyms": []
+    },
+    {
+        "skill": "business systems",
+        "synonyms": []
+    },
+    {
+        "skill": "c",
+        "synonyms": []
+    },
+    {
+        "skill": "c#",
+        "synonyms": []
+    },
+    {
+        "skill": "c++",
+        "synonyms": []
+    },
+    {
+        "skill": "cactus",
+        "synonyms": []
+    },
+    {
+        "skill": "cad",
+        "synonyms": []
+    },
+    {
+        "skill": "caffe",
+        "synonyms": []
+    },
+    {
+        "skill": "calculus",
+        "synonyms": []
+    },
+    {
+        "skill": "call center",
+        "synonyms": []
+    },
+    {
+        "skill": "caniusepython3",
+        "synonyms": []
+    },
+    {
+        "skill": "carteblanche",
+        "synonyms": []
+    },
+    {
+        "skill": "cartridge",
+        "synonyms": []
+    },
+    {
+        "skill": "case management",
+        "synonyms": []
+    },
+    {
+        "skill": "cash flow",
+        "synonyms": []
+    },
+    {
+        "skill": "cassandra-python-driver",
+        "synonyms": []
+    },
+    {
+        "skill": "cclib",
+        "synonyms": []
+    },
+    {
+        "skill": "celery",
+        "synonyms": []
+    },
+    {
+        "skill": "cement",
+        "synonyms": []
+    },
+    {
+        "skill": "cerberus",
+        "synonyms": []
+    },
+    {
+        "skill": "certification",
+        "synonyms": []
+    },
+    {
+        "skill": "cfa",
+        "synonyms": []
+    },
+    {
+        "skill": "cffi",
+        "synonyms": []
+    },
+    {
+        "skill": "change management",
+        "synonyms": []
+    },
+    {
+        "skill": "chardet",
+        "synonyms": []
+    },
+    {
+        "skill": "chemicals",
+        "synonyms": []
+    },
+    {
+        "skill": "chemistry",
+        "synonyms": []
+    },
+    {
+        "skill": "cherrypy",
+        "synonyms": []
+    },
+    {
+        "skill": "chronyk",
+        "synonyms": []
+    },
+    {
+        "skill": "circuits",
+        "synonyms": []
+    },
+    {
+        "skill": "cisco",
+        "synonyms": []
+    },
+    {
+        "skill": "click",
+        "synonyms": []
+    },
+    {
+        "skill": "client relationships",
+        "synonyms": []
+    },
+    {
+        "skill": "client service",
+        "synonyms": []
+    },
+    {
+        "skill": "client services",
+        "synonyms": []
+    },
+    {
+        "skill": "cliff",
+        "synonyms": []
+    },
+    {
+        "skill": "clint",
+        "synonyms": []
+    },
+    {
+        "skill": "clojure",
+        "synonyms": []
+    },
+    {
+        "skill": "cloud",
+        "synonyms": []
+    },
+    {
+        "skill": "cloud management",
+        "synonyms": []
+    },
+    {
+        "skill": "cloud-init",
+        "synonyms": []
+    },
+    {
+        "skill": "clpython",
+        "synonyms": []
+    },
+    {
+        "skill": "cms",
+        "synonyms": []
+    },
+    {
+        "skill": "co-op",
+        "synonyms": []
+    },
+    {
+        "skill": "coaching",
+        "synonyms": []
+    },
+    {
+        "skill": "coala",
+        "synonyms": []
+    },
+    {
+        "skill": "cocos2d",
+        "synonyms": []
+    },
+    {
+        "skill": "code2flow",
+        "synonyms": []
+    },
+    {
+        "skill": "coding",
+        "synonyms": []
+    },
+    {
+        "skill": "cola",
+        "synonyms": []
+    },
+    {
+        "skill": "colander",
+        "synonyms": []
+    },
+    {
+        "skill": "colorama",
+        "synonyms": []
+    },
+    {
+        "skill": "commissioning",
+        "synonyms": []
+    },
+    {
+        "skill": "communication",
+        "synonyms": []
+    },
+    {
+        "skill": "complex projects",
+        "synonyms": []
+    },
+    {
+        "skill": "compliance",
+        "synonyms": []
+    },
+    {
+        "skill": "computer applications",
+        "synonyms": []
+    },
+    {
+        "skill": "computer science",
+        "synonyms": []
+    },
+    {
+        "skill": "computer software",
+        "synonyms": []
+    },
+    {
+        "skill": "conda",
+        "synonyms": []
+    },
+    {
+        "skill": "config",
+        "synonyms": []
+    },
+    {
+        "skill": "configobj",
+        "synonyms": []
+    },
+    {
+        "skill": "configparser",
+        "synonyms": []
+    },
+    {
+        "skill": "construction",
+        "synonyms": []
+    },
+    {
+        "skill": "consulting",
+        "synonyms": []
+    },
+    {
+        "skill": "consulting experience",
+        "synonyms": []
+    },
+    {
+        "skill": "consulting services",
+        "synonyms": []
+    },
+    {
+        "skill": "content",
+        "synonyms": []
+    },
+    {
+        "skill": "continuous improvement",
+        "synonyms": []
+    },
+    {
+        "skill": "contract management",
+        "synonyms": []
+    },
+    {
+        "skill": "contracts",
+        "synonyms": []
+    },
+    {
+        "skill": "controls",
+        "synonyms": []
+    },
+    {
+        "skill": "conversion",
+        "synonyms": []
+    },
+    {
+        "skill": "cookiecutter",
+        "synonyms": []
+    },
+    {
+        "skill": "corel draw",
+        "synonyms": []
+    },
+    {
+        "skill": "cornice",
+        "synonyms": []
+    },
+    {
+        "skill": "correspondence",
+        "synonyms": []
+    },
+    {
+        "skill": "cost effective",
+        "synonyms": []
+    },
+    {
+        "skill": "cost reduction",
+        "synonyms": []
+    },
+    {
+        "skill": "counsel",
+        "synonyms": []
+    },
+    {
+        "skill": "cpg",
+        "synonyms": []
+    },
+    {
+        "skill": "cpr",
+        "synonyms": []
+    },
+    {
+        "skill": "cpython",
+        "synonyms": []
+    },
+    {
+        "skill": "crm",
+        "synonyms": []
+    },
+    {
+        "skill": "cross functional",
+        "synonyms": []
+    },
+    {
+        "skill": "cross-functional team",
+        "synonyms": []
+    },
+    {
+        "skill": "crossbar",
+        "synonyms": []
+    },
+    {
+        "skill": "cryptography",
+        "synonyms": []
+    },
+    {
+        "skill": "css",
+        "synonyms": []
+    },
+    {
+        "skill": "cssutils",
+        "synonyms": []
+    },
+    {
+        "skill": "csvkit",
+        "synonyms": []
+    },
+    {
+        "skill": "ctypes",
+        "synonyms": []
+    },
+    {
+        "skill": "cuisine",
+        "synonyms": []
+    },
+    {
+        "skill": "curdling",
+        "synonyms": []
+    },
+    {
+        "skill": "curses",
+        "synonyms": []
+    },
+    {
+        "skill": "customer experience",
+        "synonyms": []
+    },
+    {
+        "skill": "customer facing",
+        "synonyms": []
+    },
+    {
+        "skill": "customer management",
+        "synonyms": []
+    },
+    {
+        "skill": "customer requirements",
+        "synonyms": []
+    },
+    {
+        "skill": "customer service",
+        "synonyms": []
+    },
+    {
+        "skill": "customer-facing",
+        "synonyms": []
+    },
+    {
+        "skill": "cython",
+        "synonyms": []
+    },
+    {
+        "skill": "cytoolz",
+        "synonyms": []
+    },
+    {
+        "skill": "c�(programming language)",
+        "synonyms": []
+    },
+    {
+        "skill": "d (programming language)",
+        "synonyms": []
+    },
+    {
+        "skill": "daily operations",
+        "synonyms": []
+    },
+    {
+        "skill": "dask",
+        "synonyms": []
+    },
+    {
+        "skill": "data analysis",
+        "synonyms": []
+    },
+    {
+        "skill": "data analytics",
+        "synonyms": []
+    },
+    {
+        "skill": "data center",
+        "synonyms": []
+    },
+    {
+        "skill": "data collection",
+        "synonyms": []
+    },
+    {
+        "skill": "data entry",
+        "synonyms": []
+    },
+    {
+        "skill": "data management",
+        "synonyms": []
+    },
+    {
+        "skill": "data quality",
+        "synonyms": []
+    },
+    {
+        "skill": "database",
+        "synonyms": []
+    },
+    {
+        "skill": "datasets",
+        "synonyms": []
+    },
+    {
+        "skill": "dateutil",
+        "synonyms": []
+    },
+    {
+        "skill": "db2",
+        "synonyms": []
+    },
+    {
+        "skill": "debugging",
+        "synonyms": []
+    },
+    {
+        "skill": "defining solutions and scope",
+        "synonyms": []
+    },
+    {
+        "skill": "deform",
+        "synonyms": []
+    },
+    {
+        "skill": "dejavu",
+        "synonyms": []
+    },
+    {
+        "skill": "delegator.py subprocesses for",
+        "synonyms": []
+    },
+    {
+        "skill": "delorean",
+        "synonyms": []
+    },
+    {
+        "skill": "demiurge",
+        "synonyms": []
+    },
+    {
+        "skill": "deposits",
+        "synonyms": []
+    },
+    {
+        "skill": "design",
+        "synonyms": []
+    },
+    {
+        "skill": "desktop support",
+        "synonyms": []
+    },
+    {
+        "skill": "development activities",
+        "synonyms": []
+    },
+    {
+        "skill": "devpi",
+        "synonyms": []
+    },
+    {
+        "skill": "dh-virtualenv",
+        "synonyms": []
+    },
+    {
+        "skill": "dhcp",
+        "synonyms": []
+    },
+    {
+        "skill": "diesel",
+        "synonyms": []
+    },
+    {
+        "skill": "difflib",
+        "synonyms": []
+    },
+    {
+        "skill": "digital marketing",
+        "synonyms": []
+    },
+    {
+        "skill": "digital media",
+        "synonyms": []
+    },
+    {
+        "skill": "diskcache",
+        "synonyms": []
+    },
+    {
+        "skill": "distribution",
+        "synonyms": []
+    },
+    {
+        "skill": "django",
+        "synonyms": []
+    },
+    {
+        "skill": "django-activity-stream",
+        "synonyms": []
+    },
+    {
+        "skill": "django-allauth",
+        "synonyms": []
+    },
+    {
+        "skill": "django-bootstrap3",
+        "synonyms": []
+    },
+    {
+        "skill": "django-cache-machine",
+        "synonyms": []
+    },
+    {
+        "skill": "django-cacheops",
+        "synonyms": []
+    },
+    {
+        "skill": "django-cms",
+        "synonyms": []
+    },
+    {
+        "skill": "django-compressor",
+        "synonyms": []
+    },
+    {
+        "skill": "django-countries",
+        "synonyms": []
+    },
+    {
+        "skill": "django-crispy-forms",
+        "synonyms": []
+    },
+    {
+        "skill": "django-elastic-transcoder",
+        "synonyms": []
+    },
+    {
+        "skill": "django-guardian",
+        "synonyms": []
+    },
+    {
+        "skill": "django-haystack",
+        "synonyms": []
+    },
+    {
+        "skill": "django-oauth-toolkit",
+        "synonyms": []
+    },
+    {
+        "skill": "django-oscar",
+        "synonyms": []
+    },
+    {
+        "skill": "django-pipeline",
+        "synonyms": []
+    },
+    {
+        "skill": "django-remote-forms",
+        "synonyms": []
+    },
+    {
+        "skill": "django-rest-framework",
+        "synonyms": []
+    },
+    {
+        "skill": "django-rules",
+        "synonyms": []
+    },
+    {
+        "skill": "django-schedule",
+        "synonyms": []
+    },
+    {
+        "skill": "django-shop",
+        "synonyms": []
+    },
+    {
+        "skill": "django-simple-captcha",
+        "synonyms": []
+    },
+    {
+        "skill": "django-simple-spam-blocker",
+        "synonyms": []
+    },
+    {
+        "skill": "django-socketio",
+        "synonyms": []
+    },
+    {
+        "skill": "django-storages",
+        "synonyms": []
+    },
+    {
+        "skill": "django-suit",
+        "synonyms": []
+    },
+    {
+        "skill": "django-taggit",
+        "synonyms": []
+    },
+    {
+        "skill": "django-tastypie",
+        "synonyms": []
+    },
+    {
+        "skill": "django-viewlet",
+        "synonyms": []
+    },
+    {
+        "skill": "django-wordpress",
+        "synonyms": []
+    },
+    {
+        "skill": "django-xadmin",
+        "synonyms": []
+    },
+    {
+        "skill": "djedi-cms",
+        "synonyms": []
+    },
+    {
+        "skill": "dns",
+        "synonyms": []
+    },
+    {
+        "skill": "docker",
+        "synonyms": []
+    },
+    {
+        "skill": "docopt",
+        "synonyms": []
+    },
+    {
+        "skill": "documentation",
+        "synonyms": []
+    },
+    {
+        "skill": "dogpile.cache",
+        "synonyms": []
+    },
+    {
+        "skill": "doit",
+        "synonyms": []
+    },
+    {
+        "skill": "doitlive",
+        "synonyms": []
+    },
+    {
+        "skill": "doublex",
+        "synonyms": []
+    },
+    {
+        "skill": "drafting",
+        "synonyms": []
+    },
+    {
+        "skill": "driving record",
+        "synonyms": []
+    },
+    {
+        "skill": "due diligence",
+        "synonyms": []
+    },
+    {
+        "skill": "dynamic environment",
+        "synonyms": []
+    },
+    {
+        "skill": "e-commerce",
+        "synonyms": []
+    },
+    {
+        "skill": "ecommerce",
+        "synonyms": []
+    },
+    {
+        "skill": "economics",
+        "synonyms": []
+    },
+    {
+        "skill": "editing",
+        "synonyms": []
+    },
+    {
+        "skill": "editorial",
+        "synonyms": []
+    },
+    {
+        "skill": "elasticsearch-dsl-py",
+        "synonyms": []
+    },
+    {
+        "skill": "elasticsearch-py",
+        "synonyms": []
+    },
+    {
+        "skill": "electrical",
+        "synonyms": []
+    },
+    {
+        "skill": "electrical engineering",
+        "synonyms": []
+    },
+    {
+        "skill": "electronics",
+        "synonyms": []
+    },
+    {
+        "skill": "eliot",
+        "synonyms": []
+    },
+    {
+        "skill": "elpy",
+        "synonyms": []
+    },
+    {
+        "skill": "emacs",
+        "synonyms": []
+    },
+    {
+        "skill": "email",
+        "synonyms": []
+    },
+    {
+        "skill": "emea",
+        "synonyms": []
+    },
+    {
+        "skill": "employee engagement",
+        "synonyms": []
+    },
+    {
+        "skill": "employee relations",
+        "synonyms": []
+    },
+    {
+        "skill": "enaml",
+        "synonyms": []
+    },
+    {
+        "skill": "end user",
+        "synonyms": []
+    },
+    {
+        "skill": "engagement",
+        "synonyms": []
+    },
+    {
+        "skill": "engineering",
+        "synonyms": []
+    },
+    {
+        "skill": "english",
+        "synonyms": []
+    },
+    {
+        "skill": "enterprise resource planning",
+        "synonyms": []
+    },
+    {
+        "skill": "envelopes",
+        "synonyms": []
+    },
+    {
+        "skill": "erp",
+        "synonyms": []
+    },
+    {
+        "skill": "errbot",
+        "synonyms": []
+    },
+    {
+        "skill": "esengine",
+        "synonyms": []
+    },
+    {
+        "skill": "etl",
+        "synonyms": []
+    },
+    {
+        "skill": "eve",
+        "synonyms": []
+    },
+    {
+        "skill": "event planning",
+        "synonyms": []
+    },
+    {
+        "skill": "eventlet",
+        "synonyms": []
+    },
+    {
+        "skill": "expense tracking",
+        "synonyms": []
+    },
+    {
+        "skill": "expenses",
+        "synonyms": []
+    },
+    {
+        "skill": "experimental",
+        "synonyms": []
+    },
+    {
+        "skill": "experiments",
+        "synonyms": []
+    },
+    {
+        "skill": "external partners",
+        "synonyms": []
+    },
+    {
+        "skill": "eyed3",
+        "synonyms": []
+    },
+    {
+        "skill": "fabric",
+        "synonyms": []
+    },
+    {
+        "skill": "fabrication",
+        "synonyms": []
+    },
+    {
+        "skill": "fabtools",
+        "synonyms": []
+    },
+    {
+        "skill": "facebook",
+        "synonyms": []
+    },
+    {
+        "skill": "facebook-sdk",
+        "synonyms": []
+    },
+    {
+        "skill": "facepy",
+        "synonyms": []
+    },
+    {
+        "skill": "factory_boy",
+        "synonyms": []
+    },
+    {
+        "skill": "fake2db",
+        "synonyms": []
+    },
+    {
+        "skill": "faker",
+        "synonyms": []
+    },
+    {
+        "skill": "falcon",
+        "synonyms": []
+    },
+    {
+        "skill": "fanstatic",
+        "synonyms": []
+    },
+    {
+        "skill": "fapws3",
+        "synonyms": []
+    },
+    {
+        "skill": "fastfm",
+        "synonyms": []
+    },
+    {
+        "skill": "fda",
+        "synonyms": []
+    },
+    {
+        "skill": "feedparser",
+        "synonyms": []
+    },
+    {
+        "skill": "feincms",
+        "synonyms": []
+    },
+    {
+        "skill": "field sales",
+        "synonyms": []
+    },
+    {
+        "skill": "fileconveyor",
+        "synonyms": []
+    },
+    {
+        "skill": "filing",
+        "synonyms": []
+    },
+    {
+        "skill": "finance",
+        "synonyms": []
+    },
+    {
+        "skill": "financial analysis",
+        "synonyms": []
+    },
+    {
+        "skill": "financial analysis/modeling",
+        "synonyms": []
+    },
+    {
+        "skill": "financial controls",
+        "synonyms": []
+    },
+    {
+        "skill": "financial management",
+        "synonyms": []
+    },
+    {
+        "skill": "financial models",
+        "synonyms": []
+    },
+    {
+        "skill": "financial performance",
+        "synonyms": []
+    },
+    {
+        "skill": "financial reporting",
+        "synonyms": []
+    },
+    {
+        "skill": "financial reports",
+        "synonyms": []
+    },
+    {
+        "skill": "financial statements",
+        "synonyms": []
+    },
+    {
+        "skill": "financing",
+        "synonyms": []
+    },
+    {
+        "skill": "fitness",
+        "synonyms": []
+    },
+    {
+        "skill": "flake8",
+        "synonyms": []
+    },
+    {
+        "skill": "flanker",
+        "synonyms": []
+    },
+    {
+        "skill": "flask",
+        "synonyms": []
+    },
+    {
+        "skill": "flask-admin",
+        "synonyms": []
+    },
+    {
+        "skill": "flask-api",
+        "synonyms": []
+    },
+    {
+        "skill": "flask-api-utils",
+        "synonyms": []
+    },
+    {
+        "skill": "flask-assets",
+        "synonyms": []
+    },
+    {
+        "skill": "flask-oauthlib",
+        "synonyms": []
+    },
+    {
+        "skill": "flask-restful",
+        "synonyms": []
+    },
+    {
+        "skill": "flask-restless",
+        "synonyms": []
+    },
+    {
+        "skill": "flex",
+        "synonyms": []
+    },
+    {
+        "skill": "flexx",
+        "synonyms": []
+    },
+    {
+        "skill": "flower",
+        "synonyms": []
+    },
+    {
+        "skill": "fn.py",
+        "synonyms": []
+    },
+    {
+        "skill": "forecasting",
+        "synonyms": []
+    },
+    {
+        "skill": "forecasts",
+        "synonyms": []
+    },
+    {
+        "skill": "forex-python",
+        "synonyms": []
+    },
+    {
+        "skill": "freezegun",
+        "synonyms": []
+    },
+    {
+        "skill": "french",
+        "synonyms": []
+    },
+    {
+        "skill": "front-end",
+        "synonyms": []
+    },
+    {
+        "skill": "ftfy",
+        "synonyms": []
+    },
+    {
+        "skill": "fulfillment",
+        "synonyms": []
+    },
+    {
+        "skill": "funcy",
+        "synonyms": []
+    },
+    {
+        "skill": "fundraising",
+        "synonyms": []
+    },
+    {
+        "skill": "furl",
+        "synonyms": []
+    },
+    {
+        "skill": "future state assessment",
+        "synonyms": []
+    },
+    {
+        "skill": "fuzzywuzzy",
+        "synonyms": []
+    },
+    {
+        "skill": "gaap",
+        "synonyms": []
+    },
+    {
+        "skill": "gap analysis",
+        "synonyms": []
+    },
+    {
+        "skill": "general ledger",
+        "synonyms": []
+    },
+    {
+        "skill": "genshi",
+        "synonyms": []
+    },
+    {
+        "skill": "gensim",
+        "synonyms": []
+    },
+    {
+        "skill": "geodjango",
+        "synonyms": []
+    },
+    {
+        "skill": "geoip",
+        "synonyms": []
+    },
+    {
+        "skill": "geojson",
+        "synonyms": []
+    },
+    {
+        "skill": "geopy",
+        "synonyms": []
+    },
+    {
+        "skill": "german",
+        "synonyms": []
+    },
+    {
+        "skill": "gevent",
+        "synonyms": []
+    },
+    {
+        "skill": "ggplot",
+        "synonyms": []
+    },
+    {
+        "skill": "ghostwriting",
+        "synonyms": []
+    },
+    {
+        "skill": "gis",
+        "synonyms": []
+    },
+    {
+        "skill": "github",
+        "synonyms": []
+    },
+    {
+        "skill": "gmail",
+        "synonyms": []
+    },
+    {
+        "skill": "gooey",
+        "synonyms": []
+    },
+    {
+        "skill": "google drive",
+        "synonyms": []
+    },
+    {
+        "skill": "google-api-python-client",
+        "synonyms": []
+    },
+    {
+        "skill": "governance",
+        "synonyms": []
+    },
+    {
+        "skill": "grab",
+        "synonyms": []
+    },
+    {
+        "skill": "graphic design",
+        "synonyms": []
+    },
+    {
+        "skill": "grappelli",
+        "synonyms": []
+    },
+    {
+        "skill": "green",
+        "synonyms": []
+    },
+    {
+        "skill": "grequests",
+        "synonyms": []
+    },
+    {
+        "skill": "grumpy",
+        "synonyms": []
+    },
+    {
+        "skill": "gspread",
+        "synonyms": []
+    },
+    {
+        "skill": "gunicorn",
+        "synonyms": []
+    },
+    {
+        "skill": "gunnery",
+        "synonyms": []
+    },
+    {
+        "skill": "hadoop",
+        "synonyms": []
+    },
+    {
+        "skill": "happybase",
+        "synonyms": []
+    },
+    {
+        "skill": "hardware",
+        "synonyms": []
+    },
+    {
+        "skill": "hashids",
+        "synonyms": []
+    },
+    {
+        "skill": "haul",
+        "synonyms": []
+    },
+    {
+        "skill": "hbase",
+        "synonyms": []
+    },
+    {
+        "skill": "health",
+        "synonyms": []
+    },
+    {
+        "skill": "healthcare",
+        "synonyms": []
+    },
+    {
+        "skill": "help desk",
+        "synonyms": []
+    },
+    {
+        "skill": "hermescache",
+        "synonyms": []
+    },
+    {
+        "skill": "higher education",
+        "synonyms": []
+    },
+    {
+        "skill": "hive",
+        "synonyms": []
+    },
+    {
+        "skill": "hmap",
+        "synonyms": []
+    },
+    {
+        "skill": "honcho",
+        "synonyms": []
+    },
+    {
+        "skill": "hospital",
+        "synonyms": []
+    },
+    {
+        "skill": "hospitality",
+        "synonyms": []
+    },
+    {
+        "skill": "hotel",
+        "synonyms": []
+    },
+    {
+        "skill": "hotels",
+        "synonyms": []
+    },
+    {
+        "skill": "howdoi",
+        "synonyms": []
+    },
+    {
+        "skill": "hp alm",
+        "synonyms": []
+    },
+    {
+        "skill": "hris",
+        "synonyms": []
+    },
+    {
+        "skill": "html",
+        "synonyms": []
+    },
+    {
+        "skill": "html2text",
+        "synonyms": []
+    },
+    {
+        "skill": "html5",
+        "synonyms": []
+    },
+    {
+        "skill": "html5lib",
+        "synonyms": []
+    },
+    {
+        "skill": "httmock",
+        "synonyms": []
+    },
+    {
+        "skill": "httpie",
+        "synonyms": []
+    },
+    {
+        "skill": "httplib2",
+        "synonyms": []
+    },
+    {
+        "skill": "httpretty",
+        "synonyms": []
+    },
+    {
+        "skill": "huey",
+        "synonyms": []
+    },
+    {
+        "skill": "hug",
+        "synonyms": []
+    },
+    {
+        "skill": "human resource",
+        "synonyms": []
+    },
+    {
+        "skill": "human resources",
+        "synonyms": []
+    },
+    {
+        "skill": "hyde",
+        "synonyms": []
+    },
+    {
+        "skill": "hypothesis",
+        "synonyms": []
+    },
+    {
+        "skill": "ibm",
+        "synonyms": []
+    },
+    {
+        "skill": "id3reader",
+        "synonyms": []
+    },
+    {
+        "skill": "illustrator",
+        "synonyms": []
+    },
+    {
+        "skill": "imbox",
+        "synonyms": []
+    },
+    {
+        "skill": "imghdr",
+        "synonyms": []
+    },
+    {
+        "skill": "imgseek",
+        "synonyms": []
+    },
+    {
+        "skill": "immigration",
+        "synonyms": []
+    },
+    {
+        "skill": "implicit",
+        "synonyms": []
+    },
+    {
+        "skill": "improvement",
+        "synonyms": []
+    },
+    {
+        "skill": "in-store",
+        "synonyms": []
+    },
+    {
+        "skill": "inbox.py",
+        "synonyms": []
+    },
+    {
+        "skill": "indesign",
+        "synonyms": []
+    },
+    {
+        "skill": "industry experience",
+        "synonyms": []
+    },
+    {
+        "skill": "industry trends",
+        "synonyms": []
+    },
+    {
+        "skill": "information management",
+        "synonyms": []
+    },
+    {
+        "skill": "information security",
+        "synonyms": []
+    },
+    {
+        "skill": "information system",
+        "synonyms": []
+    },
+    {
+        "skill": "information technology",
+        "synonyms": []
+    },
+    {
+        "skill": "ino",
+        "synonyms": []
+    },
+    {
+        "skill": "installation",
+        "synonyms": []
+    },
+    {
+        "skill": "instructional design",
+        "synonyms": []
+    },
+    {
+        "skill": "instrumentation",
+        "synonyms": []
+    },
+    {
+        "skill": "interactive",
+        "synonyms": []
+    },
+    {
+        "skill": "internal audit",
+        "synonyms": []
+    },
+    {
+        "skill": "internal communications",
+        "synonyms": []
+    },
+    {
+        "skill": "internal controls",
+        "synonyms": []
+    },
+    {
+        "skill": "internal customers",
+        "synonyms": []
+    },
+    {
+        "skill": "internal stakeholders",
+        "synonyms": []
+    },
+    {
+        "skill": "international",
+        "synonyms": []
+    },
+    {
+        "skill": "intranet",
+        "synonyms": []
+    },
+    {
+        "skill": "inventory",
+        "synonyms": []
+    },
+    {
+        "skill": "inventory controls",
+        "synonyms": []
+    },
+    {
+        "skill": "inventory management",
+        "synonyms": []
+    },
+    {
+        "skill": "investigate",
+        "synonyms": []
+    },
+    {
+        "skill": "investigation",
+        "synonyms": []
+    },
+    {
+        "skill": "investigations",
+        "synonyms": []
+    },
+    {
+        "skill": "invoices",
+        "synonyms": []
+    },
+    {
+        "skill": "invoicing",
+        "synonyms": []
+    },
+    {
+        "skill": "ios",
+        "synonyms": []
+    },
+    {
+        "skill": "ipdb",
+        "synonyms": []
+    },
+    {
+        "skill": "iphone",
+        "synonyms": []
+    },
+    {
+        "skill": "ironpython",
+        "synonyms": []
+    },
+    {
+        "skill": "iso",
+        "synonyms": []
+    },
+    {
+        "skill": "it infrastructure",
+        "synonyms": []
+    },
+    {
+        "skill": "itil",
+        "synonyms": []
+    },
+    {
+        "skill": "jad",
+        "synonyms": []
+    },
+    {
+        "skill": "java",
+        "synonyms": []
+    },
+    {
+        "skill": "javascript",
+        "synonyms": []
+    },
+    {
+        "skill": "jedi-vim",
+        "synonyms": []
+    },
+    {
+        "skill": "jieba",
+        "synonyms": []
+    },
+    {
+        "skill": "jinja-assets-compressor",
+        "synonyms": []
+    },
+    {
+        "skill": "jinja2",
+        "synonyms": []
+    },
+    {
+        "skill": "jira",
+        "synonyms": []
+    },
+    {
+        "skill": "joblib",
+        "synonyms": []
+    },
+    {
+        "skill": "johnny-cache",
+        "synonyms": []
+    },
+    {
+        "skill": "jose",
+        "synonyms": []
+    },
+    {
+        "skill": "journal entries",
+        "synonyms": []
+    },
+    {
+        "skill": "journalism",
+        "synonyms": []
+    },
+    {
+        "skill": "js",
+        "synonyms": []
+    },
+    {
+        "skill": "json",
+        "synonyms": []
+    },
+    {
+        "skill": "jsonschema",
+        "synonyms": []
+    },
+    {
+        "skill": "jsp",
+        "synonyms": []
+    },
+    {
+        "skill": "jupyter",
+        "synonyms": []
+    },
+    {
+        "skill": "jython",
+        "synonyms": []
+    },
+    {
+        "skill": "kaban",
+        "synonyms": []
+    },
+    {
+        "skill": "keras",
+        "synonyms": []
+    },
+    {
+        "skill": "key performance indicators",
+        "synonyms": []
+    },
+    {
+        "skill": "keyboard",
+        "synonyms": []
+    },
+    {
+        "skill": "kivy",
+        "synonyms": []
+    },
+    {
+        "skill": "kotti",
+        "synonyms": []
+    },
+    {
+        "skill": "kpi",
+        "synonyms": []
+    },
+    {
+        "skill": "kpis",
+        "synonyms": []
+    },
+    {
+        "skill": "lamson",
+        "synonyms": []
+    },
+    {
+        "skill": "lan",
+        "synonyms": []
+    },
+    {
+        "skill": "langid.py",
+        "synonyms": []
+    },
+    {
+        "skill": "lassie",
+        "synonyms": []
+    },
+    {
+        "skill": "law enforcement",
+        "synonyms": []
+    },
+    {
+        "skill": "leadership development",
+        "synonyms": []
+    },
+    {
+        "skill": "lean",
+        "synonyms": []
+    },
+    {
+        "skill": "legal",
+        "synonyms": []
+    },
+    {
+        "skill": "lektor",
+        "synonyms": []
+    },
+    {
+        "skill": "levenshtein",
+        "synonyms": []
+    },
+    {
+        "skill": "libffm",
+        "synonyms": []
+    },
+    {
+        "skill": "licensing",
+        "synonyms": []
+    },
+    {
+        "skill": "liclipse",
+        "synonyms": []
+    },
+    {
+        "skill": "life cycle",
+        "synonyms": []
+    },
+    {
+        "skill": "lifecycle",
+        "synonyms": []
+    },
+    {
+        "skill": "lightfm",
+        "synonyms": []
+    },
+    {
+        "skill": "lighting",
+        "synonyms": []
+    },
+    {
+        "skill": "line_profiler",
+        "synonyms": []
+    },
+    {
+        "skill": "linux",
+        "synonyms": []
+    },
+    {
+        "skill": "litigation",
+        "synonyms": []
+    },
+    {
+        "skill": "localshop",
+        "synonyms": []
+    },
+    {
+        "skill": "locust",
+        "synonyms": []
+    },
+    {
+        "skill": "logbook",
+        "synonyms": []
+    },
+    {
+        "skill": "logging",
+        "synonyms": []
+    },
+    {
+        "skill": "logistics",
+        "synonyms": []
+    },
+    {
+        "skill": "luigi",
+        "synonyms": []
+    },
+    {
+        "skill": "lxml",
+        "synonyms": []
+    },
+    {
+        "skill": "m3u8",
+        "synonyms": []
+    },
+    {
+        "skill": "machine learning",
+        "synonyms": ["ml", "deep learning", "ai modeling"]
+    },
+    {
+        "skill": "magic",
+        "synonyms": []
+    },
+    {
+        "skill": "mako",
+        "synonyms": []
+    },
+    {
+        "skill": "mamba",
+        "synonyms": []
+    },
+    {
+        "skill": "manage projects",
+        "synonyms": []
+    },
+    {
+        "skill": "management consulting",
+        "synonyms": []
+    },
+    {
+        "skill": "management experience",
+        "synonyms": []
+    },
+    {
+        "skill": "mango db",
+        "synonyms": []
+    },
+    {
+        "skill": "markdown",
+        "synonyms": []
+    },
+    {
+        "skill": "market research",
+        "synonyms": []
+    },
+    {
+        "skill": "marketing",
+        "synonyms": []
+    },
+    {
+        "skill": "marketing materials",
+        "synonyms": []
+    },
+    {
+        "skill": "marketing plans",
+        "synonyms": []
+    },
+    {
+        "skill": "marketing programs",
+        "synonyms": []
+    },
+    {
+        "skill": "marketing strategy",
+        "synonyms": []
+    },
+    {
+        "skill": "markupsafe",
+        "synonyms": []
+    },
+    {
+        "skill": "marmir",
+        "synonyms": []
+    },
+    {
+        "skill": "marrow",
+        "synonyms": []
+    },
+    {
+        "skill": "marshmallow",
+        "synonyms": []
+    },
+    {
+        "skill": "math",
+        "synonyms": []
+    },
+    {
+        "skill": "mathematics",
+        "synonyms": []
+    },
+    {
+        "skill": "matlab",
+        "synonyms": []
+    },
+    {
+        "skill": "matplotlib",
+        "synonyms": []
+    },
+    {
+        "skill": "matrix",
+        "synonyms": []
+    },
+    {
+        "skill": "mechanical engineering",
+        "synonyms": []
+    },
+    {
+        "skill": "mechanicalsoup",
+        "synonyms": []
+    },
+    {
+        "skill": "media relations",
+        "synonyms": []
+    },
+    {
+        "skill": "medical device",
+        "synonyms": []
+    },
+    {
+        "skill": "meinheld",
+        "synonyms": []
+    },
+    {
+        "skill": "memory_profiler",
+        "synonyms": []
+    },
+    {
+        "skill": "merchandising",
+        "synonyms": []
+    },
+    {
+        "skill": "merchant",
+        "synonyms": []
+    },
+    {
+        "skill": "metrics",
+        "synonyms": []
+    },
+    {
+        "skill": "mezzanine",
+        "synonyms": []
+    },
+    {
+        "skill": "micawber",
+        "synonyms": []
+    },
+    {
+        "skill": "micropython",
+        "synonyms": []
+    },
+    {
+        "skill": "microsoft excel",
+        "synonyms": ["ms excel", "excel"]
+    },
+    {
+        "skill": "microsoft office",
+        "synonyms": []
+    },
+    {
+        "skill": "microsoft office suite",
+        "synonyms": []
+    },
+    {
+        "skill": "microsoft powerpoint",
+        "synonyms": []
+    },
+    {
+        "skill": "microsoft sharepoint",
+        "synonyms": []
+    },
+    {
+        "skill": "microsoft sql",
+        "synonyms": []
+    },
+    {
+        "skill": "microsoft visio",
+        "synonyms": []
+    },
+    {
+        "skill": "microsoft word",
+        "synonyms": []
+    },
+    {
+        "skill": "migration",
+        "synonyms": []
+    },
+    {
+        "skill": "mimesis",
+        "synonyms": []
+    },
+    {
+        "skill": "mimetypes",
+        "synonyms": []
+    },
+    {
+        "skill": "mingus",
+        "synonyms": []
+    },
+    {
+        "skill": "mininet",
+        "synonyms": []
+    },
+    {
+        "skill": "mining",
+        "synonyms": []
+    },
+    {
+        "skill": "mis",
+        "synonyms": []
+    },
+    {
+        "skill": "mistune",
+        "synonyms": []
+    },
+    {
+        "skill": "mixer",
+        "synonyms": []
+    },
+    {
+        "skill": "mkdocs",
+        "synonyms": []
+    },
+    {
+        "skill": "mobile",
+        "synonyms": []
+    },
+    {
+        "skill": "mock",
+        "synonyms": []
+    },
+    {
+        "skill": "model_mommy",
+        "synonyms": []
+    },
+    {
+        "skill": "modeling",
+        "synonyms": []
+    },
+    {
+        "skill": "modoboa",
+        "synonyms": []
+    },
+    {
+        "skill": "moment",
+        "synonyms": []
+    },
+    {
+        "skill": "money",
+        "synonyms": []
+    },
+    {
+        "skill": "mortgage",
+        "synonyms": []
+    },
+    {
+        "skill": "mouse",
+        "synonyms": []
+    },
+    {
+        "skill": "moviepy",
+        "synonyms": []
+    },
+    {
+        "skill": "mrjob",
+        "synonyms": []
+    },
+    {
+        "skill": "mrq",
+        "synonyms": []
+    },
+    {
+        "skill": "ms project",
+        "synonyms": []
+    },
+    {
+        "skill": "multiprocessing",
+        "synonyms": []
+    },
+    {
+        "skill": "mvp",
+        "synonyms": []
+    },
+    {
+        "skill": "mxnet",
+        "synonyms": []
+    },
+    {
+        "skill": "mycli",
+        "synonyms": []
+    },
+    {
+        "skill": "mypy",
+        "synonyms": []
+    },
+    {
+        "skill": "mysql",
+        "synonyms": []
+    },
+    {
+        "skill": "mysql-python",
+        "synonyms": []
+    },
+    {
+        "skill": "mysqlclient",
+        "synonyms": []
+    },
+    {
+        "skill": "napalm",
+        "synonyms": []
+    },
+    {
+        "skill": "negotiation",
+        "synonyms": []
+    },
+    {
+        "skill": "netius",
+        "synonyms": []
+    },
+    {
+        "skill": "network automation",
+        "synonyms": []
+    },
+    {
+        "skill": "network configuration",
+        "synonyms": []
+    },
+    {
+        "skill": "network design",
+        "synonyms": []
+    },
+    {
+        "skill": "networking",
+        "synonyms": []
+    },
+    {
+        "skill": "networkx",
+        "synonyms": []
+    },
+    {
+        "skill": "neupy",
+        "synonyms": []
+    },
+    {
+        "skill": "newspaper",
+        "synonyms": []
+    },
+    {
+        "skill": "nikola",
+        "synonyms": []
+    },
+    {
+        "skill": "nipy",
+        "synonyms": []
+    },
+    {
+        "skill": "nltk",
+        "synonyms": []
+    },
+    {
+        "skill": "non-profit",
+        "synonyms": []
+    },
+    {
+        "skill": "nose",
+        "synonyms": []
+    },
+    {
+        "skill": "nose2",
+        "synonyms": []
+    },
+    {
+        "skill": "nosql",
+        "synonyms": []
+    },
+    {
+        "skill": "nude.py",
+        "synonyms": []
+    },
+    {
+        "skill": "nuitka",
+        "synonyms": []
+    },
+    {
+        "skill": "numba",
+        "synonyms": []
+    },
+    {
+        "skill": "numpy",
+        "synonyms": []
+    },
+    {
+        "skill": "nupic",
+        "synonyms": []
+    },
+    {
+        "skill": "nylas",
+        "synonyms": []
+    },
+    {
+        "skill": "oauthlib",
+        "synonyms": []
+    },
+    {
+        "skill": "objective-c",
+        "synonyms": []
+    },
+    {
+        "skill": "obspy",
+        "synonyms": []
+    },
+    {
+        "skill": "octave",
+        "synonyms": []
+    },
+    {
+        "skill": "office software",
+        "synonyms": []
+    },
+    {
+        "skill": "on-boarding",
+        "synonyms": []
+    },
+    {
+        "skill": "on-call",
+        "synonyms": []
+    },
+    {
+        "skill": "open source",
+        "synonyms": []
+    },
+    {
+        "skill": "opencv",
+        "synonyms": []
+    },
+    {
+        "skill": "opengraph",
+        "synonyms": []
+    },
+    {
+        "skill": "openpyxl",
+        "synonyms": []
+    },
+    {
+        "skill": "openserver",
+        "synonyms": []
+    },
+    {
+        "skill": "openstack",
+        "synonyms": []
+    },
+    {
+        "skill": "operating systems",
+        "synonyms": []
+    },
+    {
+        "skill": "operational excellence",
+        "synonyms": []
+    },
+    {
+        "skill": "operations",
+        "synonyms": []
+    },
+    {
+        "skill": "operations management",
+        "synonyms": []
+    },
+    {
+        "skill": "opps",
+        "synonyms": []
+    },
+    {
+        "skill": "oracle",
+        "synonyms": []
+    },
+    {
+        "skill": "orange",
+        "synonyms": []
+    },
+    {
+        "skill": "orator",
+        "synonyms": []
+    },
+    {
+        "skill": "ordering",
+        "synonyms": []
+    },
+    {
+        "skill": "os",
+        "synonyms": []
+    },
+    {
+        "skill": "oursql",
+        "synonyms": []
+    },
+    {
+        "skill": "outreach",
+        "synonyms": []
+    },
+    {
+        "skill": "outsourcing",
+        "synonyms": []
+    },
+    {
+        "skill": "p",
+        "synonyms": []
+    },
+    {
+        "skill": "pagan",
+        "synonyms": []
+    },
+    {
+        "skill": "panda3d",
+        "synonyms": []
+    },
+    {
+        "skill": "pandas",
+        "synonyms": []
+    },
+    {
+        "skill": "pangu.py",
+        "synonyms": []
+    },
+    {
+        "skill": "paramiko",
+        "synonyms": []
+    },
+    {
+        "skill": "parser",
+        "synonyms": []
+    },
+    {
+        "skill": "partnership",
+        "synonyms": []
+    },
+    {
+        "skill": "partnerships",
+        "synonyms": []
+    },
+    {
+        "skill": "passlib",
+        "synonyms": []
+    },
+    {
+        "skill": "paste",
+        "synonyms": []
+    },
+    {
+        "skill": "path.py",
+        "synonyms": []
+    },
+    {
+        "skill": "pathlib",
+        "synonyms": []
+    },
+    {
+        "skill": "pathpicker",
+        "synonyms": []
+    },
+    {
+        "skill": "pattern",
+        "synonyms": []
+    },
+    {
+        "skill": "pay per click",
+        "synonyms": []
+    },
+    {
+        "skill": "payments",
+        "synonyms": []
+    },
+    {
+        "skill": "payroll",
+        "synonyms": []
+    },
+    {
+        "skill": "pdb++",
+        "synonyms": []
+    },
+    {
+        "skill": "pdf",
+        "synonyms": []
+    },
+    {
+        "skill": "pdfminer",
+        "synonyms": []
+    },
+    {
+        "skill": "pdoc",
+        "synonyms": []
+    },
+    {
+        "skill": "peachpy",
+        "synonyms": []
+    },
+    {
+        "skill": "peewee",
+        "synonyms": []
+    },
+    {
+        "skill": "pelican",
+        "synonyms": []
+    },
+    {
+        "skill": "pendulum",
+        "synonyms": []
+    },
+    {
+        "skill": "peoplesoft",
+        "synonyms": []
+    },
+    {
+        "skill": "percol",
+        "synonyms": []
+    },
+    {
+        "skill": "performance improvement",
+        "synonyms": []
+    },
+    {
+        "skill": "performance metrics",
+        "synonyms": []
+    },
+    {
+        "skill": "perl",
+        "synonyms": []
+    },
+    {
+        "skill": "pexpect",
+        "synonyms": []
+    },
+    {
+        "skill": "pgcli",
+        "synonyms": []
+    },
+    {
+        "skill": "pharmaceutical",
+        "synonyms": []
+    },
+    {
+        "skill": "pharmacy",
+        "synonyms": []
+    },
+    {
+        "skill": "phone calls",
+        "synonyms": []
+    },
+    {
+        "skill": "phonenumbers",
+        "synonyms": []
+    },
+    {
+        "skill": "photography",
+        "synonyms": []
+    },
+    {
+        "skill": "photoshop",
+        "synonyms": []
+    },
+    {
+        "skill": "php",
+        "synonyms": []
+    },
+    {
+        "skill": "physical security",
+        "synonyms": []
+    },
+    {
+        "skill": "physics",
+        "synonyms": []
+    },
+    {
+        "skill": "pickledb",
+        "synonyms": []
+    },
+    {
+        "skill": "pillow",
+        "synonyms": []
+    },
+    {
+        "skill": "pingo",
+        "synonyms": []
+    },
+    {
+        "skill": "pip",
+        "synonyms": []
+    },
+    {
+        "skill": "pip-tools",
+        "synonyms": []
+    },
+    {
+        "skill": "pipelinedb",
+        "synonyms": []
+    },
+    {
+        "skill": "pipenv",
+        "synonyms": []
+    },
+    {
+        "skill": "pivot",
+        "synonyms": []
+    },
+    {
+        "skill": "pivot tables",
+        "synonyms": []
+    },
+    {
+        "skill": "pl/sql",
+        "synonyms": []
+    },
+    {
+        "skill": "plan",
+        "synonyms": []
+    },
+    {
+        "skill": "planning and enacting cash-flows",
+        "synonyms": []
+    },
+    {
+        "skill": "platformio",
+        "synonyms": []
+    },
+    {
+        "skill": "plone",
+        "synonyms": []
+    },
+    {
+        "skill": "ply",
+        "synonyms": []
+    },
+    {
+        "skill": "plyvel",
+        "synonyms": []
+    },
+    {
+        "skill": "pmp",
+        "synonyms": []
+    },
+    {
+        "skill": "policies",
+        "synonyms": []
+    },
+    {
+        "skill": "polyglot",
+        "synonyms": []
+    },
+    {
+        "skill": "ponyorm",
+        "synonyms": []
+    },
+    {
+        "skill": "portfolio management",
+        "synonyms": []
+    },
+    {
+        "skill": "portia",
+        "synonyms": []
+    },
+    {
+        "skill": "positioning",
+        "synonyms": []
+    },
+    {
+        "skill": "postgresql",
+        "synonyms": []
+    },
+    {
+        "skill": "powerbi",
+        "synonyms": []
+    },
+    {
+        "skill": "powerpoint",
+        "synonyms": []
+    },
+    {
+        "skill": "pox",
+        "synonyms": []
+    },
+    {
+        "skill": "pr",
+        "synonyms": []
+    },
+    {
+        "skill": "predictive analytics",
+        "synonyms": []
+    },
+    {
+        "skill": "presentation",
+        "synonyms": []
+    },
+    {
+        "skill": "presentations",
+        "synonyms": []
+    },
+    {
+        "skill": "process",
+        "synonyms": []
+    },
+    {
+        "skill": "process development",
+        "synonyms": []
+    },
+    {
+        "skill": "process improvement",
+        "synonyms": []
+    },
+    {
+        "skill": "process improvements",
+        "synonyms": []
+    },
+    {
+        "skill": "procurement",
+        "synonyms": []
+    },
+    {
+        "skill": "product design",
+        "synonyms": []
+    },
+    {
+        "skill": "product development",
+        "synonyms": []
+    },
+    {
+        "skill": "product knowledge",
+        "synonyms": []
+    },
+    {
+        "skill": "product launch",
+        "synonyms": []
+    },
+    {
+        "skill": "product line",
+        "synonyms": []
+    },
+    {
+        "skill": "product management",
+        "synonyms": []
+    },
+    {
+        "skill": "product marketing",
+        "synonyms": []
+    },
+    {
+        "skill": "product owner",
+        "synonyms": []
+    },
+    {
+        "skill": "product quality",
+        "synonyms": []
+    },
+    {
+        "skill": "profig",
+        "synonyms": []
+    },
+    {
+        "skill": "profiling",
+        "synonyms": []
+    },
+    {
+        "skill": "program development",
+        "synonyms": []
+    },
+    {
+        "skill": "program management",
+        "synonyms": []
+    },
+    {
+        "skill": "programming",
+        "synonyms": []
+    },
+    {
+        "skill": "project delivery",
+        "synonyms": []
+    },
+    {
+        "skill": "project management",
+        "synonyms": []
+    },
+    {
+        "skill": "project management skills",
+        "synonyms": []
+    },
+    {
+        "skill": "project plan",
+        "synonyms": []
+    },
+    {
+        "skill": "project planning",
+        "synonyms": []
+    },
+    {
+        "skill": "proposal",
+        "synonyms": []
+    },
+    {
+        "skill": "prospecting",
+        "synonyms": []
+    },
+    {
+        "skill": "protocols",
+        "synonyms": []
+    },
+    {
+        "skill": "prototype",
+        "synonyms": []
+    },
+    {
+        "skill": "prototyping",
+        "synonyms": []
+    },
+    {
+        "skill": "psutil",
+        "synonyms": []
+    },
+    {
+        "skill": "psychology",
+        "synonyms": []
+    },
+    {
+        "skill": "psycopg2",
+        "synonyms": []
+    },
+    {
+        "skill": "ptpython",
+        "synonyms": []
+    },
+    {
+        "skill": "ptvs",
+        "synonyms": []
+    },
+    {
+        "skill": "public health",
+        "synonyms": []
+    },
+    {
+        "skill": "public policy",
+        "synonyms": []
+    },
+    {
+        "skill": "public relations",
+        "synonyms": []
+    },
+    {
+        "skill": "publishing",
+        "synonyms": []
+    },
+    {
+        "skill": "pudb",
+        "synonyms": []
+    },
+    {
+        "skill": "pulsar",
+        "synonyms": []
+    },
+    {
+        "skill": "purchase orders",
+        "synonyms": []
+    },
+    {
+        "skill": "purchasing",
+        "synonyms": []
+    },
+    {
+        "skill": "purl",
+        "synonyms": []
+    },
+    {
+        "skill": "py2app",
+        "synonyms": []
+    },
+    {
+        "skill": "py2exe",
+        "synonyms": []
+    },
+    {
+        "skill": "py2neo",
+        "synonyms": []
+    },
+    {
+        "skill": "pyaudioanalysis",
+        "synonyms": []
+    },
+    {
+        "skill": "pyautogui",
+        "synonyms": []
+    },
+    {
+        "skill": "pybarcode",
+        "synonyms": []
+    },
+    {
+        "skill": "pybuilder",
+        "synonyms": []
+    },
+    {
+        "skill": "pycallgraph",
+        "synonyms": []
+    },
+    {
+        "skill": "pycassa",
+        "synonyms": []
+    },
+    {
+        "skill": "pycco",
+        "synonyms": []
+    },
+    {
+        "skill": "pycharm",
+        "synonyms": []
+    },
+    {
+        "skill": "pycuda",
+        "synonyms": []
+    },
+    {
+        "skill": "pydal",
+        "synonyms": []
+    },
+    {
+        "skill": "pydub",
+        "synonyms": []
+    },
+    {
+        "skill": "pydy",
+        "synonyms": []
+    },
+    {
+        "skill": "pyechonest",
+        "synonyms": []
+    },
+    {
+        "skill": "pyenv",
+        "synonyms": []
+    },
+    {
+        "skill": "pyexcel",
+        "synonyms": []
+    },
+    {
+        "skill": "pyfiglet",
+        "synonyms": []
+    },
+    {
+        "skill": "pygal",
+        "synonyms": []
+    },
+    {
+        "skill": "pygame",
+        "synonyms": []
+    },
+    {
+        "skill": "pygeoip",
+        "synonyms": []
+    },
+    {
+        "skill": "pyglet",
+        "synonyms": []
+    },
+    {
+        "skill": "pygments",
+        "synonyms": []
+    },
+    {
+        "skill": "pygobject",
+        "synonyms": []
+    },
+    {
+        "skill": "pygram",
+        "synonyms": []
+    },
+    {
+        "skill": "pygraphviz",
+        "synonyms": []
+    },
+    {
+        "skill": "pyicu",
+        "synonyms": []
+    },
+    {
+        "skill": "pyinstaller",
+        "synonyms": []
+    },
+    {
+        "skill": "pyjion",
+        "synonyms": []
+    },
+    {
+        "skill": "pyjwt",
+        "synonyms": []
+    },
+    {
+        "skill": "pylama",
+        "synonyms": []
+    },
+    {
+        "skill": "pylibmc",
+        "synonyms": []
+    },
+    {
+        "skill": "pylint",
+        "synonyms": []
+    },
+    {
+        "skill": "pymc",
+        "synonyms": []
+    },
+    {
+        "skill": "pymongo",
+        "synonyms": []
+    },
+    {
+        "skill": "pymssql",
+        "synonyms": []
+    },
+    {
+        "skill": "pymysql",
+        "synonyms": []
+    },
+    {
+        "skill": "pynacl",
+        "synonyms": []
+    },
+    {
+        "skill": "pynsist",
+        "synonyms": []
+    },
+    {
+        "skill": "pyocr",
+        "synonyms": []
+    },
+    {
+        "skill": "pyogre",
+        "synonyms": []
+    },
+    {
+        "skill": "pyopengl",
+        "synonyms": []
+    },
+    {
+        "skill": "pyparsing",
+        "synonyms": []
+    },
+    {
+        "skill": "pypattyrn",
+        "synonyms": []
+    },
+    {
+        "skill": "pypdf2",
+        "synonyms": []
+    },
+    {
+        "skill": "pypinyin",
+        "synonyms": []
+    },
+    {
+        "skill": "pypy",
+        "synonyms": []
+    },
+    {
+        "skill": "pyqt",
+        "synonyms": []
+    },
+    {
+        "skill": "pyqtgraph",
+        "synonyms": []
+    },
+    {
+        "skill": "pyquery",
+        "synonyms": []
+    },
+    {
+        "skill": "pyramid",
+        "synonyms": []
+    },
+    {
+        "skill": "pyretic",
+        "synonyms": []
+    },
+    {
+        "skill": "pyro",
+        "synonyms": []
+    },
+    {
+        "skill": "pysdl2",
+        "synonyms": []
+    },
+    {
+        "skill": "pysec",
+        "synonyms": []
+    },
+    {
+        "skill": "pyshorteners",
+        "synonyms": []
+    },
+    {
+        "skill": "pyside",
+        "synonyms": []
+    },
+    {
+        "skill": "pysolr",
+        "synonyms": []
+    },
+    {
+        "skill": "pyspark",
+        "synonyms": []
+    },
+    {
+        "skill": "pyspider",
+        "synonyms": []
+    },
+    {
+        "skill": "pyston",
+        "synonyms": []
+    },
+    {
+        "skill": "pytesseract",
+        "synonyms": []
+    },
+    {
+        "skill": "pytest",
+        "synonyms": []
+    },
+    {
+        "skill": "python",
+        "synonyms": []
+    },
+    {
+        "skill": "python(x",
+        "synonyms": []
+    },
+    {
+        "skill": "python-currencies",
+        "synonyms": []
+    },
+    {
+        "skill": "python-decouple",
+        "synonyms": []
+    },
+    {
+        "skill": "python-docx",
+        "synonyms": []
+    },
+    {
+        "skill": "python-fire",
+        "synonyms": []
+    },
+    {
+        "skill": "python-future",
+        "synonyms": []
+    },
+    {
+        "skill": "python-goose",
+        "synonyms": []
+    },
+    {
+        "skill": "python-jws",
+        "synonyms": []
+    },
+    {
+        "skill": "python-jwt",
+        "synonyms": []
+    },
+    {
+        "skill": "python-lambda",
+        "synonyms": []
+    },
+    {
+        "skill": "python-magic",
+        "synonyms": []
+    },
+    {
+        "skill": "python-markdown",
+        "synonyms": []
+    },
+    {
+        "skill": "python-mode",
+        "synonyms": []
+    },
+    {
+        "skill": "python-modernize",
+        "synonyms": []
+    },
+    {
+        "skill": "python-nameparser",
+        "synonyms": []
+    },
+    {
+        "skill": "python-oauth2",
+        "synonyms": []
+    },
+    {
+        "skill": "python-patterns",
+        "synonyms": []
+    },
+    {
+        "skill": "python-prompt-toolkit",
+        "synonyms": []
+    },
+    {
+        "skill": "python-qrcode",
+        "synonyms": []
+    },
+    {
+        "skill": "python-readability",
+        "synonyms": []
+    },
+    {
+        "skill": "python-slugify",
+        "synonyms": []
+    },
+    {
+        "skill": "python-social-auth",
+        "synonyms": []
+    },
+    {
+        "skill": "python-sql",
+        "synonyms": []
+    },
+    {
+        "skill": "python-user-agents",
+        "synonyms": []
+    },
+    {
+        "skill": "pythonlibs",
+        "synonyms": []
+    },
+    {
+        "skill": "pythonnet",
+        "synonyms": []
+    },
+    {
+        "skill": "pytime",
+        "synonyms": []
+    },
+    {
+        "skill": "pytorch",
+        "synonyms": []
+    },
+    {
+        "skill": "pytz",
+        "synonyms": []
+    },
+    {
+        "skill": "pyuserinput",
+        "synonyms": []
+    },
+    {
+        "skill": "pywebview",
+        "synonyms": []
+    },
+    {
+        "skill": "pywin32",
+        "synonyms": []
+    },
+    {
+        "skill": "pyyaml",
+        "synonyms": []
+    },
+    {
+        "skill": "pyzmq",
+        "synonyms": []
+    },
+    {
+        "skill": "quads",
+        "synonyms": []
+    },
+    {
+        "skill": "quality assurance",
+        "synonyms": []
+    },
+    {
+        "skill": "quality control",
+        "synonyms": []
+    },
+    {
+        "skill": "quality management",
+        "synonyms": []
+    },
+    {
+        "skill": "quality standards",
+        "synonyms": []
+    },
+    {
+        "skill": "queries",
+        "synonyms": []
+    },
+    {
+        "skill": "quickbooks",
+        "synonyms": []
+    },
+    {
+        "skill": "quicken",
+        "synonyms": []
+    },
+    {
+        "skill": "quokka",
+        "synonyms": []
+    },
+    {
+        "skill": "r",
+        "synonyms": []
+    },
+    {
+        "skill": "r (programming language)",
+        "synonyms": []
+    },
+    {
+        "skill": "radar",
+        "synonyms": []
+    },
+    {
+        "skill": "rauth",
+        "synonyms": []
+    },
+    {
+        "skill": "raw materials",
+        "synonyms": []
+    },
+    {
+        "skill": "rdkit",
+        "synonyms": []
+    },
+    {
+        "skill": "real estate",
+        "synonyms": []
+    },
+    {
+        "skill": "real-time",
+        "synonyms": []
+    },
+    {
+        "skill": "receivables",
+        "synonyms": []
+    },
+    {
+        "skill": "reconcile",
+        "synonyms": []
+    },
+    {
+        "skill": "reconciliation",
+        "synonyms": []
+    },
+    {
+        "skill": "recruit",
+        "synonyms": []
+    },
+    {
+        "skill": "recruiting",
+        "synonyms": []
+    },
+    {
+        "skill": "recruitment",
+        "synonyms": []
+    },
+    {
+        "skill": "redhat",
+        "synonyms": []
+    },
+    {
+        "skill": "redis-py",
+        "synonyms": []
+    },
+    {
+        "skill": "regulations",
+        "synonyms": []
+    },
+    {
+        "skill": "regulatory",
+        "synonyms": []
+    },
+    {
+        "skill": "regulatory compliance",
+        "synonyms": []
+    },
+    {
+        "skill": "regulatory requirements",
+        "synonyms": []
+    },
+    {
+        "skill": "relationship building",
+        "synonyms": []
+    },
+    {
+        "skill": "relationship management",
+        "synonyms": []
+    },
+    {
+        "skill": "relatorio",
+        "synonyms": []
+    },
+    {
+        "skill": "remote-pdb",
+        "synonyms": []
+    },
+    {
+        "skill": "renpy",
+        "synonyms": []
+    },
+    {
+        "skill": "repairs",
+        "synonyms": []
+    },
+    {
+        "skill": "report preparation",
+        "synonyms": []
+    },
+    {
+        "skill": "reporting",
+        "synonyms": []
+    },
+    {
+        "skill": "reportlab",
+        "synonyms": []
+    },
+    {
+        "skill": "reports",
+        "synonyms": []
+    },
+    {
+        "skill": "requests",
+        "synonyms": []
+    },
+    {
+        "skill": "research",
+        "synonyms": []
+    },
+    {
+        "skill": "research projects",
+        "synonyms": []
+    },
+    {
+        "skill": "researching",
+        "synonyms": []
+    },
+    {
+        "skill": "resource management",
+        "synonyms": []
+    },
+    {
+        "skill": "responses",
+        "synonyms": []
+    },
+    {
+        "skill": "rest",
+        "synonyms": []
+    },
+    {
+        "skill": "restless",
+        "synonyms": []
+    },
+    {
+        "skill": "retail",
+        "synonyms": []
+    },
+    {
+        "skill": "retention",
+        "synonyms": []
+    },
+    {
+        "skill": "revenue growth",
+        "synonyms": []
+    },
+    {
+        "skill": "rfp",
+        "synonyms": []
+    },
+    {
+        "skill": "rfps",
+        "synonyms": []
+    },
+    {
+        "skill": "ripozo",
+        "synonyms": []
+    },
+    {
+        "skill": "risk assessment",
+        "synonyms": []
+    },
+    {
+        "skill": "risk assessments",
+        "synonyms": []
+    },
+    {
+        "skill": "risk management",
+        "synonyms": []
+    },
+    {
+        "skill": "robobrowser",
+        "synonyms": []
+    },
+    {
+        "skill": "robot",
+        "synonyms": []
+    },
+    {
+        "skill": "rocket",
+        "synonyms": []
+    },
+    {
+        "skill": "role change",
+        "synonyms": []
+    },
+    {
+        "skill": "root cause",
+        "synonyms": []
+    },
+    {
+        "skill": "routing",
+        "synonyms": []
+    },
+    {
+        "skill": "rq",
+        "synonyms": []
+    },
+    {
+        "skill": "ruby",
+        "synonyms": []
+    },
+    {
+        "skill": "ruby on rails",
+        "synonyms": []
+    },
+    {
+        "skill": "s3cmd",
+        "synonyms": []
+    },
+    {
+        "skill": "s4cmd",
+        "synonyms": []
+    },
+    {
+        "skill": "saas",
+        "synonyms": []
+    },
+    {
+        "skill": "safety",
+        "synonyms": []
+    },
+    {
+        "skill": "sales",
+        "synonyms": []
+    },
+    {
+        "skill": "sales experience",
+        "synonyms": []
+    },
+    {
+        "skill": "sales goals",
+        "synonyms": []
+    },
+    {
+        "skill": "sales management",
+        "synonyms": []
+    },
+    {
+        "skill": "sales operations",
+        "synonyms": []
+    },
+    {
+        "skill": "salesforce",
+        "synonyms": []
+    },
+    {
+        "skill": "saltstack",
+        "synonyms": []
+    },
+    {
+        "skill": "sanction",
+        "synonyms": []
+    },
+    {
+        "skill": "sandman",
+        "synonyms": []
+    },
+    {
+        "skill": "sanic",
+        "synonyms": []
+    },
+    {
+        "skill": "sanitize",
+        "synonyms": []
+    },
+    {
+        "skill": "sap",
+        "synonyms": []
+    },
+    {
+        "skill": "sarge",
+        "synonyms": []
+    },
+    {
+        "skill": "sas",
+        "synonyms": []
+    },
+    {
+        "skill": "saws",
+        "synonyms": []
+    },
+    {
+        "skill": "scala",
+        "synonyms": []
+    },
+    {
+        "skill": "scapy",
+        "synonyms": []
+    },
+    {
+        "skill": "schedule",
+        "synonyms": []
+    },
+    {
+        "skill": "schedules",
+        "synonyms": []
+    },
+    {
+        "skill": "scheduling",
+        "synonyms": []
+    },
+    {
+        "skill": "schematics",
+        "synonyms": []
+    },
+    {
+        "skill": "sci",
+        "synonyms": []
+    },
+    {
+        "skill": "scikit-image",
+        "synonyms": []
+    },
+    {
+        "skill": "scikit-learn",
+        "synonyms": []
+    },
+    {
+        "skill": "scikit-video",
+        "synonyms": []
+    },
+    {
+        "skill": "scipy",
+        "synonyms": []
+    },
+    {
+        "skill": "scons",
+        "synonyms": []
+    },
+    {
+        "skill": "scrapy",
+        "synonyms": []
+    },
+    {
+        "skill": "scripting",
+        "synonyms": []
+    },
+    {
+        "skill": "scrum",
+        "synonyms": []
+    },
+    {
+        "skill": "sdlc",
+        "synonyms": []
+    },
+    {
+        "skill": "sdx",
+        "synonyms": []
+    },
+    {
+        "skill": "seaborn",
+        "synonyms": []
+    },
+    {
+        "skill": "security",
+        "synonyms": []
+    },
+    {
+        "skill": "security clearance",
+        "synonyms": []
+    },
+    {
+        "skill": "segmentation",
+        "synonyms": []
+    },
+    {
+        "skill": "selenium",
+        "synonyms": []
+    },
+    {
+        "skill": "sentry",
+        "synonyms": []
+    },
+    {
+        "skill": "seo",
+        "synonyms": []
+    },
+    {
+        "skill": "servers",
+        "synonyms": []
+    },
+    {
+        "skill": "service delivery",
+        "synonyms": []
+    },
+    {
+        "skill": "sh",
+        "synonyms": []
+    },
+    {
+        "skill": "sharepoint",
+        "synonyms": []
+    },
+    {
+        "skill": "shell",
+        "synonyms": []
+    },
+    {
+        "skill": "shoop",
+        "synonyms": []
+    },
+    {
+        "skill": "short_url",
+        "synonyms": []
+    },
+    {
+        "skill": "shortuuid",
+        "synonyms": []
+    },
+    {
+        "skill": "simplecv",
+        "synonyms": []
+    },
+    {
+        "skill": "simplejsonrpcserver",
+        "synonyms": []
+    },
+    {
+        "skill": "simpleq",
+        "synonyms": []
+    },
+    {
+        "skill": "simplexmlrpcserver",
+        "synonyms": []
+    },
+    {
+        "skill": "simpy",
+        "synonyms": []
+    },
+    {
+        "skill": "six",
+        "synonyms": []
+    },
+    {
+        "skill": "six sigma",
+        "synonyms": []
+    },
+    {
+        "skill": "sixpack",
+        "synonyms": []
+    },
+    {
+        "skill": "sketch",
+        "synonyms": []
+    },
+    {
+        "skill": "slugify",
+        "synonyms": []
+    },
+    {
+        "skill": "small business",
+        "synonyms": []
+    },
+    {
+        "skill": "snownlp",
+        "synonyms": []
+    },
+    {
+        "skill": "soap",
+        "synonyms": []
+    },
+    {
+        "skill": "social media",
+        "synonyms": []
+    },
+    {
+        "skill": "software development life cycle",
+        "synonyms": []
+    },
+    {
+        "skill": "software engineering",
+        "synonyms": []
+    },
+    {
+        "skill": "software installation",
+        "synonyms": []
+    },
+    {
+        "skill": "solaris",
+        "synonyms": []
+    },
+    {
+        "skill": "solicitation",
+        "synonyms": []
+    },
+    {
+        "skill": "solidworks",
+        "synonyms": []
+    },
+    {
+        "skill": "solrpy",
+        "synonyms": []
+    },
+    {
+        "skill": "solution architecture",
+        "synonyms": []
+    },
+    {
+        "skill": "sops",
+        "synonyms": []
+    },
+    {
+        "skill": "sortedcontainers",
+        "synonyms": []
+    },
+    {
+        "skill": "sourcing",
+        "synonyms": []
+    },
+    {
+        "skill": "spacy",
+        "synonyms": []
+    },
+    {
+        "skill": "spanish",
+        "synonyms": []
+    },
+    {
+        "skill": "spark",
+        "synonyms": []
+    },
+    {
+        "skill": "specifications",
+        "synonyms": []
+    },
+    {
+        "skill": "spelling",
+        "synonyms": []
+    },
+    {
+        "skill": "sphinx",
+        "synonyms": []
+    },
+    {
+        "skill": "spiff",
+        "synonyms": []
+    },
+    {
+        "skill": "splinter",
+        "synonyms": []
+    },
+    {
+        "skill": "sports",
+        "synonyms": []
+    },
+    {
+        "skill": "spreadsheets",
+        "synonyms": []
+    },
+    {
+        "skill": "spyder",
+        "synonyms": []
+    },
+    {
+        "skill": "sql",
+        "synonyms": []
+    },
+    {
+        "skill": "sql server",
+        "synonyms": []
+    },
+    {
+        "skill": "sqlalchemy",
+        "synonyms": []
+    },
+    {
+        "skill": "sqlparse",
+        "synonyms": []
+    },
+    {
+        "skill": "stackless",
+        "synonyms": []
+    },
+    {
+        "skill": "staffing",
+        "synonyms": []
+    },
+    {
+        "skill": "stakeholder management",
+        "synonyms": []
+    },
+    {
+        "skill": "standard operating procedures",
+        "synonyms": []
+    },
+    {
+        "skill": "standardization",
+        "synonyms": []
+    },
+    {
+        "skill": "start-up",
+        "synonyms": []
+    },
+    {
+        "skill": "startup",
+        "synonyms": []
+    },
+    {
+        "skill": "statistical analysis",
+        "synonyms": []
+    },
+    {
+        "skill": "statistics",
+        "synonyms": []
+    },
+    {
+        "skill": "statsmodels",
+        "synonyms": []
+    },
+    {
+        "skill": "status reports",
+        "synonyms": []
+    },
+    {
+        "skill": "strategic direction",
+        "synonyms": []
+    },
+    {
+        "skill": "strategic initiatives",
+        "synonyms": []
+    },
+    {
+        "skill": "strategic plans",
+        "synonyms": []
+    },
+    {
+        "skill": "strategy",
+        "synonyms": []
+    },
+    {
+        "skill": "stream-framework",
+        "synonyms": []
+    },
+    {
+        "skill": "streamparse",
+        "synonyms": []
+    },
+    {
+        "skill": "strong analytical skills",
+        "synonyms": []
+    },
+    {
+        "skill": "sublime",
+        "synonyms": []
+    },
+    {
+        "skill": "sublimejedi",
+        "synonyms": []
+    },
+    {
+        "skill": "sumy",
+        "synonyms": []
+    },
+    {
+        "skill": "supervising",
+        "synonyms": []
+    },
+    {
+        "skill": "supervisor",
+        "synonyms": []
+    },
+    {
+        "skill": "supervisory experience",
+        "synonyms": []
+    },
+    {
+        "skill": "supply chain",
+        "synonyms": []
+    },
+    {
+        "skill": "supply chain management",
+        "synonyms": []
+    },
+    {
+        "skill": "support services",
+        "synonyms": []
+    },
+    {
+        "skill": "surprise",
+        "synonyms": []
+    },
+    {
+        "skill": "swift",
+        "synonyms": []
+    },
+    {
+        "skill": "swig",
+        "synonyms": []
+    },
+    {
+        "skill": "swot analysis",
+        "synonyms": []
+    },
+    {
+        "skill": "sympy",
+        "synonyms": []
+    },
+    {
+        "skill": "system",
+        "synonyms": []
+    },
+    {
+        "skill": "system administration",
+        "synonyms": []
+    },
+    {
+        "skill": "tableau",
+        "synonyms": []
+    },
+    {
+        "skill": "tablets",
+        "synonyms": []
+    },
+    {
+        "skill": "tablib",
+        "synonyms": []
+    },
+    {
+        "skill": "talent acquisition",
+        "synonyms": []
+    },
+    {
+        "skill": "talent management",
+        "synonyms": []
+    },
+    {
+        "skill": "talkbox",
+        "synonyms": []
+    },
+    {
+        "skill": "taskflow",
+        "synonyms": []
+    },
+    {
+        "skill": "tax",
+        "synonyms": []
+    },
+    {
+        "skill": "tci/ip",
+        "synonyms": []
+    },
+    {
+        "skill": "teaching",
+        "synonyms": []
+    },
+    {
+        "skill": "tech support",
+        "synonyms": []
+    },
+    {
+        "skill": "technical",
+        "synonyms": []
+    },
+    {
+        "skill": "technical issues",
+        "synonyms": []
+    },
+    {
+        "skill": "technical knowledge",
+        "synonyms": []
+    },
+    {
+        "skill": "technical skills",
+        "synonyms": []
+    },
+    {
+        "skill": "technical skills.1",
+        "synonyms": []
+    },
+    {
+        "skill": "telecom",
+        "synonyms": []
+    },
+    {
+        "skill": "telephus",
+        "synonyms": []
+    },
+    {
+        "skill": "tensorflow",
+        "synonyms": []
+    },
+    {
+        "skill": "tensorrec",
+        "synonyms": []
+    },
+    {
+        "skill": "test case",
+        "synonyms": []
+    },
+    {
+        "skill": "test cases",
+        "synonyms": []
+    },
+    {
+        "skill": "test plans",
+        "synonyms": []
+    },
+    {
+        "skill": "testing",
+        "synonyms": []
+    },
+    {
+        "skill": "textblob",
+        "synonyms": []
+    },
+    {
+        "skill": "textract",
+        "synonyms": []
+    },
+    {
+        "skill": "tfs",
+        "synonyms": []
+    },
+    {
+        "skill": "theano",
+        "synonyms": []
+    },
+    {
+        "skill": "thefuck",
+        "synonyms": []
+    },
+    {
+        "skill": "therapeutic",
+        "synonyms": []
+    },
+    {
+        "skill": "threading",
+        "synonyms": []
+    },
+    {
+        "skill": "thumbor",
+        "synonyms": []
+    },
+    {
+        "skill": "time management",
+        "synonyms": []
+    },
+    {
+        "skill": "timeside",
+        "synonyms": []
+    },
+    {
+        "skill": "tinkerer",
+        "synonyms": []
+    },
+    {
+        "skill": "tinydb",
+        "synonyms": []
+    },
+    {
+        "skill": "tinytag",
+        "synonyms": []
+    },
+    {
+        "skill": "tkinter",
+        "synonyms": []
+    },
+    {
+        "skill": "toga",
+        "synonyms": []
+    },
+    {
+        "skill": "tomorrow",
+        "synonyms": []
+    },
+    {
+        "skill": "toolz",
+        "synonyms": []
+    },
+    {
+        "skill": "tornado",
+        "synonyms": []
+    },
+    {
+        "skill": "tox",
+        "synonyms": []
+    },
+    {
+        "skill": "trade shows",
+        "synonyms": []
+    },
+    {
+        "skill": "training",
+        "synonyms": []
+    },
+    {
+        "skill": "transactions",
+        "synonyms": []
+    },
+    {
+        "skill": "transport",
+        "synonyms": []
+    },
+    {
+        "skill": "transportation",
+        "synonyms": []
+    },
+    {
+        "skill": "travel",
+        "synonyms": []
+    },
+    {
+        "skill": "travel arrangements",
+        "synonyms": []
+    },
+    {
+        "skill": "treq",
+        "synonyms": []
+    },
+    {
+        "skill": "troubleshooting",
+        "synonyms": []
+    },
+    {
+        "skill": "try",
+        "synonyms": []
+    },
+    {
+        "skill": "turbogears",
+        "synonyms": []
+    },
+    {
+        "skill": "tv",
+        "synonyms": []
+    },
+    {
+        "skill": "twisted",
+        "synonyms": []
+    },
+    {
+        "skill": "twitter",
+        "synonyms": []
+    },
+    {
+        "skill": "twython",
+        "synonyms": []
+    },
+    {
+        "skill": "txpostgres",
+        "synonyms": []
+    },
+    {
+        "skill": "txredis",
+        "synonyms": []
+    },
+    {
+        "skill": "txzmq",
+        "synonyms": []
+    },
+    {
+        "skill": "ubuntu",
+        "synonyms": []
+    },
+    {
+        "skill": "ui",
+        "synonyms": []
+    },
+    {
+        "skill": "underwriting",
+        "synonyms": []
+    },
+    {
+        "skill": "unicode-slugify",
+        "synonyms": []
+    },
+    {
+        "skill": "unidecode",
+        "synonyms": []
+    },
+    {
+        "skill": "uniout",
+        "synonyms": []
+    },
+    {
+        "skill": "unipath",
+        "synonyms": []
+    },
+    {
+        "skill": "unittest",
+        "synonyms": []
+    },
+    {
+        "skill": "unix",
+        "synonyms": []
+    },
+    {
+        "skill": "unoconv",
+        "synonyms": []
+    },
+    {
+        "skill": "unp",
+        "synonyms": []
+    },
+    {
+        "skill": "untangle",
+        "synonyms": []
+    },
+    {
+        "skill": "updates",
+        "synonyms": []
+    },
+    {
+        "skill": "urllib3",
+        "synonyms": []
+    },
+    {
+        "skill": "urwid",
+        "synonyms": []
+    },
+    {
+        "skill": "usability",
+        "synonyms": []
+    },
+    {
+        "skill": "user experience",
+        "synonyms": []
+    },
+    {
+        "skill": "user stories",
+        "synonyms": []
+    },
+    {
+        "skill": "uvloop",
+        "synonyms": []
+    },
+    {
+        "skill": "uwsgi",
+        "synonyms": []
+    },
+    {
+        "skill": "ux",
+        "synonyms": []
+    },
+    {
+        "skill": "valid drivers license",
+        "synonyms": []
+    },
+    {
+        "skill": "valideer",
+        "synonyms": []
+    },
+    {
+        "skill": "value proposition",
+        "synonyms": []
+    },
+    {
+        "skill": "variances",
+        "synonyms": []
+    },
+    {
+        "skill": "vb script",
+        "synonyms": []
+    },
+    {
+        "skill": "vcr.py",
+        "synonyms": []
+    },
+    {
+        "skill": "vendor management",
+        "synonyms": []
+    },
+    {
+        "skill": "vendors",
+        "synonyms": []
+    },
+    {
+        "skill": "venv",
+        "synonyms": []
+    },
+    {
+        "skill": "video",
+        "synonyms": []
+    },
+    {
+        "skill": "vim",
+        "synonyms": []
+    },
+    {
+        "skill": "virtualenv",
+        "synonyms": []
+    },
+    {
+        "skill": "virtualenvwrapper",
+        "synonyms": []
+    },
+    {
+        "skill": "virtualized networks",
+        "synonyms": []
+    },
+    {
+        "skill": "visio",
+        "synonyms": []
+    },
+    {
+        "skill": "vispy",
+        "synonyms": []
+    },
+    {
+        "skill": "visual",
+        "synonyms": []
+    },
+    {
+        "skill": "vlookups",
+        "synonyms": []
+    },
+    {
+        "skill": "vmware",
+        "synonyms": []
+    },
+    {
+        "skill": "voluptuous",
+        "synonyms": []
+    },
+    {
+        "skill": "vowpal_porpoise",
+        "synonyms": []
+    },
+    {
+        "skill": "vprof",
+        "synonyms": []
+    },
+    {
+        "skill": "vue.js",
+        "synonyms": []
+    },
+    {
+        "skill": "wagtail",
+        "synonyms": []
+    },
+    {
+        "skill": "waitress",
+        "synonyms": []
+    },
+    {
+        "skill": "wan/lan",
+        "synonyms": []
+    },
+    {
+        "skill": "wand",
+        "synonyms": []
+    },
+    {
+        "skill": "warehouse",
+        "synonyms": []
+    },
+    {
+        "skill": "watchdog",
+        "synonyms": []
+    },
+    {
+        "skill": "wdb",
+        "synonyms": []
+    },
+    {
+        "skill": "weasyprint",
+        "synonyms": []
+    },
+    {
+        "skill": "web services",
+        "synonyms": []
+    },
+    {
+        "skill": "web2py",
+        "synonyms": []
+    },
+    {
+        "skill": "webargs",
+        "synonyms": []
+    },
+    {
+        "skill": "webassets",
+        "synonyms": []
+    },
+    {
+        "skill": "website",
+        "synonyms": []
+    },
+    {
+        "skill": "websocket-for-python",
+        "synonyms": []
+    },
+    {
+        "skill": "werkzeug",
+        "synonyms": []
+    },
+    {
+        "skill": "wheel",
+        "synonyms": []
+    },
+    {
+        "skill": "when.py",
+        "synonyms": []
+    },
+    {
+        "skill": "whoosh",
+        "synonyms": []
+    },
+    {
+        "skill": "widgy",
+        "synonyms": []
+    },
+    {
+        "skill": "wifi",
+        "synonyms": []
+    },
+    {
+        "skill": "windows",
+        "synonyms": []
+    },
+    {
+        "skill": "winpython",
+        "synonyms": []
+    },
+    {
+        "skill": "wireframing",
+        "synonyms": []
+    },
+    {
+        "skill": "wooey",
+        "synonyms": []
+    },
+    {
+        "skill": "word",
+        "synonyms": []
+    },
+    {
+        "skill": "wordpress",
+        "synonyms": []
+    },
+    {
+        "skill": "workflow",
+        "synonyms": []
+    },
+    {
+        "skill": "workflows",
+        "synonyms": []
+    },
+    {
+        "skill": "writing",
+        "synonyms": []
+    },
+    {
+        "skill": "wsgi-compatible",
+        "synonyms": []
+    },
+    {
+        "skill": "wtforms",
+        "synonyms": []
+    },
+    {
+        "skill": "wxpython",
+        "synonyms": []
+    },
+    {
+        "skill": "xgboost",
+        "synonyms": []
+    },
+    {
+        "skill": "xlsxwriter",
+        "synonyms": []
+    },
+    {
+        "skill": "xlwings",
+        "synonyms": []
+    },
+    {
+        "skill": "xlwt / xlrd",
+        "synonyms": []
+    },
+    {
+        "skill": "xml",
+        "synonyms": []
+    },
+    {
+        "skill": "xmldataset",
+        "synonyms": []
+    },
+    {
+        "skill": "xmltodict",
+        "synonyms": []
+    },
+    {
+        "skill": "xpinyin",
+        "synonyms": []
+    },
+    {
+        "skill": "y)",
+        "synonyms": []
+    },
+    {
+        "skill": "yagmail",
+        "synonyms": []
+    },
+    {
+        "skill": "yaml",
+        "synonyms": []
+    },
+    {
+        "skill": "yoast",
+        "synonyms": []
+    },
+    {
+        "skill": "you-get",
+        "synonyms": []
+    },
+    {
+        "skill": "youcompleteme",
+        "synonyms": []
+    },
+    {
+        "skill": "youtube-dl",
+        "synonyms": []
+    },
+    {
+        "skill": "zappa",
+        "synonyms": []
+    },
+    {
+        "skill": "zerorpc",
+        "synonyms": []
+    },
+    {
+        "skill": "zipline",
+        "synonyms": []
+    },
+    {
+        "skill": "zodb",
+        "synonyms": []
+    },
+    {
+        "skill": "zookeeper",
+        "synonyms": []
+    }
+]

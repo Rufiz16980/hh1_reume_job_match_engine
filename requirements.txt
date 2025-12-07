@@ -1,0 +1,90 @@
+# --- Core Framework ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# --- Database & ORM ---
+sqlalchemy==2.0.35
+alembic==1.13.2
+psycopg2-binary==2.9.9
+
+# --- Async & HTTP Clients ---
+httpx[http2]==0.27.2
+respx==0.21.1
+
+# --- Cache / Messaging ---
+redis==5.0.8
+
+# --- Security & Auth ---
+bcrypt==4.2.0
+PyJWT==2.9.0
+
+# --- File Handling & Uploads ---
+python-multipart==0.0.9
+python-magic-bin==0.4.14; platform_system=="Windows"
+python-magic==0.4.27; platform_system!="Windows"
+clamd==1.0.2
+
+# --- Data Validation / Config ---
+pydantic==2.12.3
+pydantic-core==2.41.4
+pydantic-settings==2.6.1
+email-validator==2.2.0
+
+# --- Testing ---
+pytest==8.3.3
+pytest-asyncio==0.24.0
+pytest-cov==5.0.0
+
+# --- Phase 2 ---
+kafka-python==2.0.2
+aiofiles==23.2.1
+confluent-kafka==2.4.0
+
+# --- Phase 3 ---
+pyspark==3.5.2
+pyarrow==17.0.0
+pandas==2.2.3
+pandera==0.20.3
+great-expectations==0.18.13
+nltk==3.9.1
+spacy==3.7.5
+
+# --- NLP & Machine Learning ---
+transformers==4.44.2
+torch==2.4.1
+accelerate==0.34.2
+sentencepiece==0.2.0
+tiktoken==0.7.0
+bitsandbytes==0.43.1   # optional, skips silently if GPU unsupported
+
+# --- Data Science & Visualization ---
+matplotlib==3.9.2
+seaborn==0.13.2
+scikit-learn==1.5.2
+scipy==1.13.1
+xgboost==2.1.2
+lightgbm==4.3.0
+mlflow==2.16.0
+
+# --- Other Utility Packages ---
+Pillow==11.0.0
+pyyaml==6.0.2
+
+# --- PostgreSQL & Database Interaction ---
+pgvector==0.4.1
+sqlalchemy-utils==0.41.2
+
+# --- Added for PDF/Word/Skill Parsing (non-LLM setup) ---
+spacy==3.7.5
+pdfplumber==0.11.4
+docx2txt==0.8
+
+pytesseract==0.3.13
+python-dateutil==2.9.0.post0
+unicodedata2==15.1.0
+
+# optional for cleaner logs
+rich==13.8.0
+
+# Frontend 
+streamlit==1.40.1

@@ -1,0 +1,71 @@
+RUFIZ BAYRAMOV 
+Maqsud Alizadeh 50  |   Baku, Azerbaijan AZ  1110 
++994 50 209 00 17   |   rbayramov16980@ada.edu.az   |   https://www.linkedin.com/in/rufiz-bayramov/ 
+ 
+EDUCATION 
+ADA University 
+Bachelor in Computer Science (GPA 3.5) 
+Baku, Azerbaijan 
+Expected May 2026 
+ 
+Selected coursework: Financial Accounting and Investment, Computer Architecture, Data Structures 
+and Algorithms, Database Systems, Data Engineering, Computer Networks, Theory of Computation, 
+Big Data Analytics, Machine Learning, Artificial Intelligence, Linear Algebra. 
+ 
+Glasgow University 
+Exchange program 
+ 
+Glasgow, Scotland 
+Fall 2024 
+ 
+Selected coursework:  Object-Oriented programming, Networks and Operating Systems, Algorithmic 
+Foundations and Discrete Mathematics, Human-Centered Design, Statistics. 
+High School Lyceum № 6                                                                                                   Baku, Azerbaijan 2011-2022 
+ 
+Order of Honour from Sabayil District for achievements in university entrance exams (622/700 p).                            
+TRAININGS & COURSES 
+STEP IT Academy                                                                                                                 Baku, Azerbaijan 2017-2019 
+ 
+Intro to programming languages like Java, Python, HTML, CSS. 
+ 
+Intro to 3D modelling with SketchUp, Blender and CLO 3D.                 
+Kaggle Learn Online courses 
+ 
+Intro to Machine Learning, Time Series, Intermediate Machine Learning, Computer Vision. 
+Hugging Face – LLM Course  
+ 
+Training on transformer-based NLP, including model fine-tuning, tokenization, dataset curation, and 
+building inference demos with Gradio. Used OpenAI API to build AI assistants. Built automated LLM 
+jailbreaking project with response evaluation system working on DeepSeek R1. 
+EXPERIENCE & ACTIVITIES 
+Institute of Electrical and Electronics Engineers (IEEE) Club, ADA University 
+Vice President                                                                                                                                                2023-Present 
+ 
+Co-founded the student branch; support operations, events, and recruitment. Volunteered at IEEE 
+17th International Conference and received a certificate for outstanding organizational support. 
+ 
+Led logistics for 15+ lectures and 10+ workshops; managed event team, guest coordination. 
+Saiket Systems (Remote, India) 
+ML Internship (Task-Based)                                                                                                                       2025 Feb–Mar  
+ 
+Performed EDA, built Power BI dashboards, and developed predictive ML model. 
+ABB (Azerbaijan International Bank), Baku, Azerbaijan 
+Data Analytics Intern                                                                                                                         June 2025 - August 
+ 
+Analyze retail customer experience data; preprocess and structure financial/behavioral data.  
+ 
+Build dashboards and automate reporting to support customer-focused insights. 
+Azercell DataMinds Bootcamp                                                                                                  July 2025 - September 
+Built end-to-end ML & data engineering workflows covering math foundations, EDA, feature engineering, 
+model selection, and ML models (regression, clustering, boosting); engineered pipelines with Spark, Kafka & 
+Airflow, containerized and automated via Docker, Git & CI/CD; applied MLOps for AWS deployment, 
+developed Streamlit apps, and projects including a RAG chatbot. 
+ADDITIONAL INFORMATION 
+• Programming:Python(NumPy,Pandas,SciKit-Learn), C++, Java(Intermediate),PostgreSQL, Assembly(ARM32) 
+• Math and Documentation: R Studio, LaTeX.  
+• Network administration (Intermediate): Wireshark, Cisco Packet Tracer. 
+• Office software: MS Word, MS Excel, MS PowerPoint, MS Teams, PowerBI, Tableau.  
+• GitHub: https://github.com/Rufiz16980/portfolio-projects  
+• Languages: Azerbaijani (native), Russian (fluent), English (fluent, IELTS 7.5), French (intermediate, DELF A2).  
+• Hobbies: Avid traveller, having visited 10+ countries and experienced diverse cultures. 
+• Soft Skills: Strong problem-solving, adaptability, and leadership skills experience working in diverse teams. 
